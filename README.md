@@ -1,39 +1,17 @@
-# 💧 AI-Powered Smart Water Quality Monitoring and Pollution Detection System
+# 🌊 AI-Based Water Pollution Control (3D Working Model)
 
-**Academic Project:** B.Sc. 3rd Year – 5th Semester (Chemistry Honours)  
-**Academic Session:** 2026–2027  
+Welcome to our B.Sc. Chemistry Honors & AI Project! This repository demonstrates how Artificial Intelligence monitors river water quality in real time and automates pollution control.
 
----
+## 📄 1. Open Complete 3D Working Model PDF
+👉 **[Click Here to Open 3D Step-by-Step Working Model PDF](./AI_Water_Pollution_3D_StepByStep_Model.pdf)**
 
-## 📌 Project Overview
-This project presents an AI-driven smart water quality monitoring and early-warning pollution detection system. By analyzing real-time physicochemical sensor parameters (**pH, Turbidity, Temperature, and Electrical Conductivity**), Machine Learning algorithms classify water safety and detect sudden contamination events.
-
----
-
-## ⚙️ How AI Controls & Detects Water Pollution
-1. **Multi-Parameter Pattern Recognition:** Analyzes correlations across pH, Turbidity, Temperature, and EC simultaneously instead of relying on single static thresholds.
-2. **Pollution Source Identification:** Distinguishes between Industrial Chemical Waste, Domestic Sewage, Agricultural Fertilizer Runoff, and Soil Erosion based on sensor signatures.
-3. **Anomaly Detection (Isolation Forest):** Flags sudden, unseen chemical spills or abnormal parameter combinations in real time.
-4. **False Alarm Reduction:** Separates normal diurnal warming/seasonal shifts from true pollution events.
-5. **Real-Time Early Warning & WQI:** Computes a composite **Water Quality Index (WQI)** and triggers instant alerts so authorities can act before contaminated water reaches communities.
+## ▶️ 2. Run Python AI Model Live (Click Below)
+👉 **[Click Here to Run `water_ai.py` Live in Google Colab](https://google.com)**
 
 ---
 
-## 🔄 System Working Flow
-`Water Sample` ➔ `Physicochemical Sensors (pH, Turbidity, Temp, EC)` ➔ `Microcontroller (ESP32 / Arduino)` ➔ `Z-Score Normalization` ➔ `AI Model (Random Forest + Isolation Forest)` ➔ `Dashboard & Pollution Alert`
-
----
-
-## 📊 Monitored Water Quality Parameters
-
-| Parameter | Unit | Safe Drinking Range | Pollution Alert Trigger |
-| :--- | :--- | :--- | :--- |
-| **pH** | pH units (0–14) | 6.5 – 8.5 | < 6.0 or > 8.8 |
-| **Turbidity** | NTU | < 1.0 – 5.0 NTU | > 10.0 NTU |
-| **Temperature** | °C | 10 °C – 28 °C | Sudden ΔT > +3 °C |
-| **Conductivity (EC)** | µS/cm | 50 – 800 µS/cm | > 1,500 µS/cm |
-
----
-
-## ⚠️ Disclaimer
-*This system is an educational decision-support and early-warning prototype. Certified laboratory testing is required for official drinking-water potability certification.*
+### 🔍 Step-by-Step Overview of Our 3D Model
+1. **River IoT Sensors & Drone (Input):** Measures pH, Turbidity, Dissolved Oxygen, and TDS while scanning surface pollution.
+2. **Wireless Telemetry (Data Flow):** Sends real-time sensor values directly to the central AI processor.
+3. **Central AI Microchip (`water_ai.py`):** Runs a Random Forest Machine Learning model to classify water as **Safe** or **Polluted**.
+4. **Automated Treatment Plant (Control):** Triggers filtration and chemical dosing automatically when pollution is detected.
