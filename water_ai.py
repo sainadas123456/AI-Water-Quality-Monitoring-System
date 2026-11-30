@@ -19,7 +19,6 @@ for fname in file_candidates:
         print(f"Dataset loaded: {fname}")
         break
 
-# Generate sample chemistry data if CSV is not found
 if df is None:
     print("Using built-in water chemistry parameters for AI model...")
     np.random.seed(42)
@@ -60,8 +59,8 @@ print(f"AI Model Trained Successfully | Accuracy: {accuracy:.2f}%\n")
 # Step 4: Live Water Pollution Prediction
 def check_water_quality(sample_dict):
     sample_df = pd.DataFrame([sample_dict])
-    prediction = model.predict(sample_df)[0]
-    probability = model.predict_proba(sample_df)[0][prediction] * 100
+    prediction = model.predict(sample_df)
+    probability = model.predict_proba(sample_df)[prediction] * 100
     
     if prediction == 1:
         status = "SAFE (Potable Water)"
@@ -91,4 +90,3 @@ sample_2 = {
 
 check_water_quality(sample_1)
 check_water_quality(sample_2)
-
